@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="NexLicit: consultoria em licitações públicas no noroeste paulista. Captação de editais, análise técnica e documentação de habilitação com quem já foi pregoeiro e fornecedor.">
+
+<!-- Open Graph / redes sociais (WhatsApp, Instagram, Facebook, LinkedIn) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="NexLicit: Consultoria em Licitações Públicas">
+<meta property="og:description" content="Captação de editais, análise técnica e documentação de habilitação, com quem já foi pregoeiro e fornecedor. Atendimento no noroeste paulista.">
+<meta property="og:image" content="/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NexLicit: Consultoria em Licitações Públicas">
+<meta name="twitter:description" content="Captação de editais, análise técnica e documentação de habilitação, com quem já foi pregoeiro e fornecedor.">
+<meta name="twitter:image" content="/og-image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect width='30' height='30' rx='8' fill='%2312233D'/%3E%3Cpath d='M8 16 12.5 20.5 22 9.5' stroke='%23A2782A' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E">
+<title>NexLicit: Consultoria em Licitações Públicas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#12233D;
+    --ink-soft:#2C4468;
+    --paper:#F1ECE0;
+    --paper-deep:#E4DCC8;
+    --card:#FBF9F3;
+    --brass:#A2782A;
+    --stamp:#8B2E2E;
+    --line: rgba(18,35,61,0.14);
+    --line-strong: rgba(18,35,61,0.28);
+    --shadow: 0 18px 40px -22px rgba(18,35,61,0.35);
+  }
+
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'IBM Plex Sans', sans-serif;
+    font-size:16px;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{background:var(--brass); color:var(--paper);}
+
+  a{color:inherit; text-decoration:none;}
+  ul{list-style:none;}
+  img,svg{display:block; max-width:100%;}
+
+  .mono{font-family:'IBM Plex Mono', monospace;}
+  .eyebrow{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.72rem;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--brass);
+    font-weight:500;
+  }
+
+  h1,h2,h3{
+    font-family:'Newsreader', serif;
+    font-weight:600;
+    line-height:1.1;
+    letter-spacing:-0.01em;
+  }
+
+  section[id]{scroll-margin-top:90px;}
+
+  .wrap{
+    max-width:1140px;
+    margin:0 auto;
+    padding:0 28px;
+  }
+
+  /* ---------- Buttons ---------- */
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:14px 26px;
+    border-radius:3px;
+    font-family:'IBM Plex Sans', sans-serif;
+    font-weight:600;
+    font-size:0.95rem;
+    cursor:pointer;
+    border:1px solid transparent;
+    transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+  }
+  .btn:focus-visible{outline:2px solid var(--brass); outline-offset:3px;}
+  .btn-primary{
+    background:var(--ink);
+    color:var(--paper);
+  }
+  .btn-primary:hover{transform:translateY(-2px); box-shadow:var(--shadow);}
+  .btn-primary:active{transform:translateY(0); opacity:0.85;}
+  .btn-ghost{
+    background:transparent;
+    color:var(--ink);
+    border-color:var(--line-strong);
+  }
+  .btn-ghost:hover{background:var(--paper-deep);}
+  .btn-ghost:active{background:var(--line-strong);}
+  .btn svg{width:18px; height:18px; flex-shrink:0;}
+
+  /* ---------- Nav ---------- */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:rgba(241,236,224,0.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:18px 0;
+  }
+  .logo{
+    display:flex; align-items:center; gap:11px;
+  }
+  .logo-mark{flex-shrink:0;}
+  .logo-text{display:flex; flex-direction:column; line-height:1;}
+  .logo-word{
+    font-family:'Newsreader', serif;
+    font-weight:700;
+    font-size:1.5rem;
+    letter-spacing:-0.02em;
+  }
+  .logo-tag{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.6rem;
+    letter-spacing:0.16em;
+    color:var(--ink-soft);
+    margin-top:3px;
+  }
+  .footer-logo{display:flex; align-items:center; gap:9px;}
+  .footer-logo .logo-mark svg{width:20px; height:20px;}
+  .nav-links{
+    display:flex; gap:34px;
+    font-size:0.92rem;
+    font-weight:500;
+  }
+  .nav-links a{
+    position:relative;
+    padding:4px 0;
+  }
+  .nav-links a::after{
+    content:'';
+    position:absolute; left:0; bottom:0;
+    width:0; height:1px;
+    background:var(--brass);
+    transition:width .22s ease;
+  }
+  .nav-links a:hover::after{width:100%;}
+  .nav-cta{display:flex; align-items:center; flex-shrink:0;}
+  .nav .btn-primary{padding:11px 20px; font-size:0.86rem;}
+
+  @media (max-width:1024px){
+    .nav-links{display:none;}
+  }
+  @media (max-width:480px){
+    .logo-tag{display:none;}
+    .nav .btn-primary{padding:10px 14px; font-size:0.82rem;}
+    .nav .btn-primary svg{width:16px; height:16px;}
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    padding:76px 0 60px;
+    display:grid;
+    grid-template-columns:1.05fr 0.95fr;
+    gap:56px;
+    align-items:center;
+  }
+  .hero h1{
+    font-size:clamp(2.1rem, 3.6vw, 3.05rem);
+    margin:18px 0 22px;
+  }
+  .hero h1 em{
+    font-style:italic;
+    color:var(--brass);
+  }
+  .hero p.lead{
+    font-size:1.08rem;
+    color:var(--ink-soft);
+    max-width:52ch;
+    margin-bottom:34px;
+  }
+  .hero-actions{
+    display:flex; gap:16px; flex-wrap:wrap;
+    opacity:0; transform:translateY(10px);
+    animation:riseIn .7s ease .35s forwards;
+  }
+
+  @keyframes riseIn{
+    to{opacity:1; transform:translateY(0);}
+  }
+  .hero > div:first-child > *{
+    opacity:0; transform:translateY(14px);
+    animation-name:riseIn;
+    animation-duration:.7s;
+    animation-timing-function:ease;
+    animation-fill-mode:forwards;
+    /* Longhand de propósito (sem animation-delay aqui): o atalho "animation"
+       reseta o delay pra 0 em qualquer elemento que ele alcance, o que
+       anulava o escalonamento definido logo abaixo (eyebrow/h1/lead/botões
+       apareciam todos juntos em vez de um após o outro). */
+  }
+  .hero .eyebrow{animation-delay:.05s;}
+  .hero h1{animation-delay:.15s;}
+  .hero p.lead{animation-delay:.25s;}
+
+  /* ---------- Doc card (signature UI mock) ---------- */
+  .doc-card{
+    background:var(--ink);
+    color:var(--paper);
+    border-radius:6px;
+    padding:26px 26px 22px;
+    box-shadow:var(--shadow);
+    position:relative;
+    opacity:0;
+    transform:translateY(22px) scale(0.98);
+    animation:cardRiseIn .8s cubic-bezier(.16,1,.3,1) .3s forwards;
+  }
+  @keyframes cardRiseIn{
+    to{opacity:1; transform:translateY(0) scale(1);}
+  }
+  .doc-card::before{
+    content:'';
+    position:absolute; inset:0;
+    border-radius:inherit; /* antes dependia de overflow:hidden no pai, que também cortava a sombra */
+    background:radial-gradient(circle at 85% 0%, rgba(162,120,42,0.22), transparent 55%);
+    pointer-events:none;
+  }
+  .doc-head{
+    display:flex; align-items:center; justify-content:space-between;
+    padding-bottom:16px;
+    margin-bottom:16px;
+    border-bottom:1px solid rgba(241,236,224,0.16);
+  }
+  .doc-title{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.72rem;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:rgba(241,236,224,0.75);
+  }
+  .doc-id{font-size:0.68rem; color:rgba(241,236,224,0.4);}
+  .doc-list{display:flex; flex-direction:column; gap:2px;}
+  .doc-item{
+    display:flex; align-items:center; gap:12px;
+    padding:11px 4px;
+    border-bottom:1px dashed rgba(241,236,224,0.1);
+    font-size:0.88rem;
+    color:rgba(241,236,224,0.55);
+    transition:color .3s ease;
+  }
+  .doc-item:last-child{border-bottom:none;}
+  .doc-check{
+    flex-shrink:0;
+    width:19px; height:19px;
+    border-radius:4px;
+    border:1.5px solid rgba(241,236,224,0.3);
+    display:flex; align-items:center; justify-content:center;
+    transition:background .3s ease, border-color .3s ease;
+  }
+  .doc-check svg{
+    width:12px; height:12px;
+    opacity:0;
+    transform:scale(0.6);
+    transition:opacity .25s ease, transform .25s ease;
+  }
+  .doc-item.checked{color:var(--paper);}
+  .doc-item.checked .doc-check{
+    background:var(--brass);
+    border-color:var(--brass);
+  }
+  .doc-item.checked .doc-check svg{opacity:1; transform:scale(1);}
+  .doc-footer{
+    margin-top:18px;
+    padding-top:16px;
+    border-top:1px solid rgba(241,236,224,0.16);
+    display:flex; align-items:center; gap:8px;
+  }
+  .doc-footer .dot{
+    width:7px; height:7px; border-radius:50%;
+    background:#7CBE8C;
+    box-shadow:0 0 0 3px rgba(124,190,140,0.2);
+  }
+  .doc-footer span.mono{font-size:0.72rem; color:rgba(241,236,224,0.6);}
+
+  @media (max-width: 900px){
+    .hero{grid-template-columns:1fr; padding-top:48px;}
+  }
+  @media (max-width:560px){
+    .hero-actions{flex-direction:column; align-items:stretch;}
+    .hero-actions .btn{justify-content:center; width:100%;}
+  }
+
+  /* ---------- Stats ---------- */
+  .stats{
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+    padding:36px 0;
+  }
+  .stats .wrap{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:24px;
+  }
+  .stat b{
+    display:block;
+    font-family:'Newsreader', serif;
+    font-weight:600;
+    font-size:2.1rem;
+    color:var(--ink);
+  }
+  .stat span{
+    font-size:0.85rem;
+    color:var(--ink-soft);
+  }
+  @media (max-width:760px){
+    .stats .wrap{grid-template-columns:repeat(2,1fr); row-gap:28px;}
+  }
+
+  /* ---------- Section shell ---------- */
+  /* Espaçamento assimétrico de propósito: mais espaço ANTES de cada título
+     (seção anterior) do que depois do próprio conteúdo da seção. Com espaço
+     igual dos dois lados, o olho não sabe se aquele vão pertence ao tópico
+     anterior ou ao próximo — por isso a sensação de "colado" no de cima.
+
+     IMPORTANTE: uso seletores de ID aqui (não a tag "section" sozinha) de
+     propósito. Toda seção de conteúdo tem a classe .wrap (que define o
+     padding lateral), e uma classe sempre pesa mais que um seletor de
+     elemento na cascata do CSS — não importa a ordem no arquivo. Um
+     "section{padding:...}" genérico perdia silenciosamente essa disputa
+     pra ".wrap{padding:0 28px}" e nunca chegava a valer, o que fazia o
+     espaçamento vertical real vir só de sobras de margem do conteúdo
+     (por isso a sensação de bagunça, mesmo após eu ter "corrigido" isso
+     antes). ID vence .wrap de forma garantida. */
+  #diferencial, #servicos, #funciona, #habilitacao, #regiao, #sobre, #contato{
+    padding:112px 28px 72px;
+  }
+  .section-head{
+    max-width:640px;
+    margin-bottom:56px;
+  }
+  .section-head h2{
+    font-size:clamp(1.7rem, 2.6vw, 2.3rem);
+    margin-top:12px;
+  }
+  .section-head p{
+    color:var(--ink-soft);
+    margin-top:14px;
+    font-size:1.02rem;
+  }
+  @media (max-width:600px){
+    #diferencial, #servicos, #funciona, #habilitacao, #regiao, #sobre, #contato{
+      padding:80px 20px 56px;
+    }
+    .section-head{margin-bottom:40px;}
+  }
+
+  /* Linha divisória no topo de cada tópico de conteúdo (exceto a faixa
+     escura de habilitação, que já se destaca sozinha pela cor): marca
+     visual clara de onde um assunto termina e o próximo começa. */
+  #diferencial, #servicos, #funciona, #regiao, #sobre, #contato{
+    border-top:1px solid var(--line);
+  }
+
+  /* ---------- Diferencial (3 lados) ---------- */
+  .sides{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:1px;
+    background:var(--line-strong);
+    border:1px solid var(--line-strong);
+    border-radius:6px;
+    overflow:hidden;
+  }
+  .side{
+    background:var(--card);
+    padding:34px 28px;
+  }
+  .side .num{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.75rem;
+    color:var(--brass);
+    margin-bottom:16px;
+    display:block;
+  }
+  .side h3{
+    font-size:1.25rem;
+    margin-bottom:12px;
+  }
+  .side p{color:var(--ink-soft); font-size:0.95rem;}
+  @media (max-width:900px){
+    .sides{grid-template-columns:1fr;}
+  }
+
+  /* ---------- Serviços ---------- */
+  .flagship{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+    margin-bottom:26px;
+  }
+  .flag-card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:6px;
+    padding:30px 26px;
+    transition:box-shadow .2s ease, transform .2s ease;
+  }
+  .flag-card:hover{box-shadow:var(--shadow); transform:translateY(-3px);}
+  .flag-card .eyebrow{margin-bottom:14px; display:block;}
+  .flag-card h3{font-size:1.15rem; margin-bottom:10px;}
+  .flag-card p{color:var(--ink-soft); font-size:0.92rem;}
+  @media (max-width:900px){
+    .flagship{grid-template-columns:1fr;}
+  }
+
+  .more-services{
+    border-top:1px solid var(--line);
+    padding-top:26px;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:14px 40px;
+  }
+  .more-services li{
+    display:flex; align-items:baseline; gap:12px;
+    font-size:0.96rem;
+    padding:10px 0;
+    border-bottom:1px dashed var(--line);
+  }
+  .more-services li::before{
+    content:'+';
+    font-family:'IBM Plex Mono', monospace;
+    color:var(--brass);
+    font-weight:600;
+  }
+  @media (max-width:700px){
+    .more-services{grid-template-columns:1fr;}
+  }
+
+  /* ---------- Como funciona ---------- */
+  .process{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:24px;
+  }
+  .step .num{
+    font-family:'Newsreader', serif;
+    font-size:2.4rem;
+    font-weight:600;
+    line-height:1;
+    margin-bottom:14px;
+    color:var(--paper-deep); /* cor de segurança: visível mesmo sem suporte a text-stroke */
+  }
+  @supports (-webkit-text-stroke: 1px black){
+    .step .num{
+      color:transparent;
+      -webkit-text-stroke:1.4px var(--ink-soft);
+    }
+  }
+  .step h3{font-size:1.05rem; margin-bottom:8px;}
+  .step p{color:var(--ink-soft); font-size:0.9rem;}
+  @media (max-width:900px){
+    .process{grid-template-columns:1fr 1fr; row-gap:34px;}
+  }
+
+  /* ---------- Habilitação / Stamp signature ---------- */
+  .habilita{
+    background:var(--ink);
+    color:var(--paper);
+    border-radius:8px;
+    padding:60px 48px;
+    display:grid;
+    grid-template-columns:1fr auto;
+    align-items:center;
+    gap:40px;
+  }
+  .habilita h2{
+    color:var(--paper);
+    font-size:clamp(1.5rem,2.4vw,2rem);
+    margin-bottom:16px;
+  }
+  .habilita p{
+    color:rgba(241,236,224,0.75);
+    max-width:46ch;
+  }
+  .stamp-wrap{
+    width:150px; height:150px;
+    position:relative;
+    flex-shrink:0;
+  }
+  .stamp-wrap svg{
+    opacity:0;
+    transform:scale(1.5) rotate(6deg);
+  }
+  .stamp-wrap.in-view svg{
+    animation:stampHit .55s cubic-bezier(.2,1.4,.4,1) forwards;
+  }
+  @keyframes stampHit{
+    0%{opacity:0; transform:scale(1.6) rotate(10deg);}
+    60%{opacity:1; transform:scale(0.94) rotate(-6deg);}
+    100%{opacity:1; transform:scale(1) rotate(-8deg);}
+  }
+  @media (max-width:760px){
+    .habilita{grid-template-columns:1fr; text-align:left; padding:44px 28px;}
+  }
+
+  /* ---------- Região ---------- */
+  .region-tags{
+    display:flex; flex-wrap:wrap; gap:10px;
+    margin-top:28px;
+  }
+  .region-tags span{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.78rem;
+    padding:8px 14px;
+    border:1px solid var(--line-strong);
+    border-radius:20px;
+    color:var(--ink-soft);
+  }
+
+  /* ---------- Sobre ---------- */
+  .team{
+    display:flex;
+    flex-direction:column;
+    gap:48px;
+  }
+  .team-member{
+    display:grid;
+    grid-template-columns:auto 1fr;
+    gap:40px;
+    align-items:start;
+  }
+  .team-member + .team-member{
+    padding-top:48px;
+    border-top:1px solid var(--line);
+  }
+  .avatar{
+    width:96px; height:96px;
+    border-radius:50%;
+    flex-shrink:0;
+    overflow:hidden;
+    background:var(--ink);
+  }
+  .avatar img{
+    width:100%; height:100%;
+    object-fit:cover;
+    display:block;
+  }
+  .team-member p{color:var(--ink-soft); max-width:62ch; margin-bottom:14px;}
+  .team-member strong{color:var(--ink);}
+  .about-links{
+    display:flex; flex-wrap:wrap; gap:22px;
+    margin-top:20px;
+    padding-top:20px;
+    border-top:1px solid var(--line);
+  }
+  .about-links a{
+    display:inline-flex; align-items:center; gap:8px;
+    padding:10px 6px;
+    margin:-10px -6px;
+    font-size:0.88rem;
+    font-weight:500;
+    color:var(--ink);
+    border-bottom:1px solid transparent;
+    border-radius:4px;
+    transition:border-color .18s ease, color .18s ease, background-color .18s ease;
+  }
+  .about-links a:hover{border-color:var(--brass); color:var(--brass);}
+  .about-links a:active{background-color:var(--paper-deep); color:var(--brass);}
+  @media (max-width:600px){
+    .team-member{grid-template-columns:1fr;}
+  }
+
+  /* ---------- Formulário de contato ---------- */
+  .contact-form{
+    max-width:560px;
+    display:flex;
+    flex-direction:column;
+    gap:16px;
+  }
+  .form-row{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:16px;
+  }
+  .contact-form label{
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+    font-size:0.85rem;
+    font-weight:500;
+    color:var(--ink-soft);
+  }
+  .contact-form input[type="text"],
+  .contact-form input[type="tel"],
+  .contact-form input[type="email"],
+  .contact-form textarea{
+    font-family:'IBM Plex Sans', sans-serif;
+    font-size:16px; /* mantém 16px+ para o iOS não dar zoom automático ao focar */
+    padding:12px 14px;
+    border:1px solid var(--line-strong);
+    border-radius:4px;
+    background:var(--card);
+    color:var(--ink);
+    resize:vertical;
+  }
+  .contact-form input:focus,
+  .contact-form textarea:focus{
+    outline:2px solid var(--brass);
+    outline-offset:1px;
+  }
+  .contact-form .consent{
+    flex-direction:row;
+    align-items:flex-start;
+    gap:10px;
+    font-size:0.82rem;
+  }
+  .contact-form .consent input{margin-top:3px; flex-shrink:0;}
+  .contact-form .consent a{text-decoration:underline; color:var(--ink);}
+  .contact-form button{align-self:flex-start;}
+  .hp-field{position:absolute; left:-9999px;}
+  @media (max-width:560px){
+    .form-row{grid-template-columns:1fr;}
+    .contact-form button{align-self:stretch; justify-content:center;}
+  }
+
+  /* ---------- Final CTA ---------- */
+  .final-cta{
+    text-align:center;
+    padding:100px 0 90px;
+  }
+  .final-cta h2{
+    font-size:clamp(1.9rem,3.4vw,2.6rem);
+    max-width:16ch;
+    margin:0 auto 26px;
+  }
+  .final-cta .btn{margin-top:8px;}
+
+  footer{
+    border-top:1px solid var(--line);
+    padding:34px 0;
+  }
+  footer .wrap{
+    display:flex; justify-content:space-between; align-items:center;
+    flex-wrap:wrap; gap:14px;
+    font-size:0.82rem;
+    color:var(--ink-soft);
+  }
+  footer .wrap a{transition:color .18s ease;}
+  footer .wrap a:hover{color:var(--brass);}
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{animation:none !important; transition:none !important;}
+    .hero > div:first-child > *, .hero-actions{opacity:1; transform:none;}
+    .stamp-wrap svg{opacity:1; transform:none;}
+    .doc-card{opacity:1; transform:none;}
+  }
+</style>
+</head>
+<body>
+
+<svg style="position:absolute; width:0; height:0; overflow:hidden;" aria-hidden="true">
+  <symbol id="icon-whatsapp" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.35 5.15L2 22l4.97-1.31A9.94 9.94 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2Zm5.2 14.27c-.22.62-1.28 1.2-1.77 1.24-.46.05-.9.23-3.03-.63-2.57-1.06-4.24-3.7-4.37-3.87-.13-.17-1.04-1.38-1.04-2.63 0-1.25.66-1.86.89-2.11.22-.24.5-.3.66-.3.17 0 .33 0 .48.01.16.01.36-.06.56.43.22.53.74 1.83.8 1.97.07.14.11.3.02.48-.09.18-.14.29-.28.44-.14.16-.29.35-.42.47-.14.14-.28.28-.12.55.16.28.71 1.16 1.52 1.88 1.05.93 1.93 1.22 2.21 1.36.28.14.44.12.61-.07.17-.2.71-.83.9-1.11.19-.28.38-.24.63-.14.26.09 1.63.77 1.91.91.28.14.47.21.54.33.07.12.07.68-.15 1.3Z"/>
+  </symbol>
+  <symbol id="icon-logo-mark" viewBox="0 0 30 30">
+    <rect x="1" y="1" width="28" height="28" rx="8" fill="#12233D"/>
+    <path d="M8 16 12.5 20.5 22 9.5" stroke="#A2782A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </symbol>
+</svg>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <div class="logo">
+        <span class="logo-mark"><svg width="30" height="30" aria-hidden="true" focusable="false"><use href="#icon-logo-mark"/></svg></span>
+        <span class="logo-text">
+          <span class="logo-word">NexLicit</span>
+          <span class="logo-tag">CONSULTORIA EM LICITAÇÕES</span>
+        </span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#funciona">Como funciona</a></li>
+        <li><a href="#diferencial">Diferencial</a></li>
+        <li><a href="#regiao">Região</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a class="btn btn-primary" href="https://wa.me/5517996728469?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20NexLicit%20e%20gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20de%20consultoria%20em%20licita%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-whatsapp"/></svg>
+          WhatsApp
+        </a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero wrap">
+    <div>
+      <span class="eyebrow">Consultoria em licitações públicas · Noroeste Paulista</span>
+      <h1>Pregoeiro. Fornecedor. Hoje, <em>do seu lado</em>.</h1>
+      <p class="lead">A NexLicit acompanha os editais do seu setor e da sua região, monta sua documentação de habilitação com o rigor de quem já esteve do outro lado da mesa, e não deixa nenhum prazo passar.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://wa.me/5517996728469?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20NexLicit%20e%20gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20de%20consultoria%20em%20licita%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-whatsapp"/></svg>
+          Falar no WhatsApp
+        </a>
+        <a class="btn btn-ghost" href="#funciona">Ver como funciona</a>
+      </div>
+    </div>
+
+    <div class="doc-card" aria-hidden="true">
+      <div class="doc-head">
+        <span class="doc-title">Checklist de habilitação</span>
+        <span class="doc-id mono">Nº 000842</span>
+      </div>
+      <div class="doc-list" id="docList"></div>
+      <div class="doc-footer">
+        <span class="dot"></span>
+        <span class="mono">Pronto para envio</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="wrap">
+      <div class="stat"><b class="mono">+5 anos</b><span>de experiência em licitações públicas</span></div>
+      <div class="stat"><b class="mono">1000+</b><span>processos de habilitação montados</span></div>
+      <div class="stat"><b class="mono">500+</b><span>licitações disputadas como fornecedor</span></div>
+      <div class="stat"><b class="mono">50+</b><span>clientes assessorados</span></div>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAL -->
+  <section id="diferencial" class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Por que a NexLicit</span>
+      <h2>Poucos consultores conhecem os três lados da mesa</h2>
+      <p>A maioria vê licitação só pela documentação. Eu vi por dentro da comissão, na disputa como fornecedor e na tecnologia que sustenta tudo isso.</p>
+    </div>
+    <div class="sides">
+      <div class="side">
+        <span class="num mono">O PREGOEIRO</span>
+        <h3>Sei o que a comissão exige</h3>
+        <p>Mais de três anos como Pregoeiro em prefeitura. Sei exatamente onde a maioria das propostas falha, porque já fui eu quem reprovava.</p>
+      </div>
+      <div class="side">
+        <span class="num mono">O FORNECEDOR</span>
+        <h3>Sei o que vence uma disputa</h3>
+        <p>Mais de 500 licitações disputadas como fornecedor de produtos hospitalares, nas esferas estadual, federal e municipal. Conheço a pressão do outro lado.</p>
+      </div>
+      <div class="side">
+        <span class="num mono">A TECNOLOGIA</span>
+        <h3>Sei não deixar prazo passar</h3>
+        <p>Como Customer Success em uma empresa de software para licitações, aprendi a usar tecnologia para monitorar oportunidades, e trago isso para cada cliente.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section id="servicos" class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Serviços</span>
+      <h2>Onde a NexLicit entrega mais valor</h2>
+      <p>Três frentes concentram a maior parte do trabalho técnico e do resultado: o restante dá suporte a elas.</p>
+    </div>
+
+    <div class="flagship">
+      <div class="flag-card">
+        <span class="eyebrow">01 · Carro-chefe</span>
+        <h3>Captação de oportunidades e editais</h3>
+        <p>Acompanhamento contínuo de editais no seu setor e região, com alertas antes de o prazo apertar, para você nunca ficar sabendo tarde demais.</p>
+      </div>
+      <div class="flag-card">
+        <span class="eyebrow">02 · Carro-chefe</span>
+        <h3>Análise de editais e documentação de habilitação</h3>
+        <p>Leitura técnica de cada edital, identificando riscos e chances reais de sucesso, seguida da montagem e revisão completa da documentação. Já foram mais de 1.000 processos.</p>
+      </div>
+      <div class="flag-card">
+        <span class="eyebrow">03 · Carro-chefe</span>
+        <h3>Tecnologia integrada</h3>
+        <p>Uso de ferramentas próprias para cruzar palavras-chave, prazos e documentos num só lugar, reduzindo erro manual e mantendo tudo sob controle.</p>
+      </div>
+    </div>
+
+    <ul class="more-services">
+      <li>Cadastro em portais de compras públicas</li>
+      <li>Acompanhamento de pregões em andamento</li>
+      <li>Treinamento para equipes internas</li>
+      <li>Estratégia comercial para licitações</li>
+    </ul>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section id="funciona" class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Como funciona</span>
+      <h2>Do primeiro alerta ao resultado do pregão</h2>
+    </div>
+    <div class="process">
+      <div class="step">
+        <span class="num mono">01</span>
+        <h3>Mapeamento</h3>
+        <p>Levantamos os editais do seu setor na sua região, sem que você precise procurar.</p>
+      </div>
+      <div class="step">
+        <span class="num mono">02</span>
+        <h3>Análise</h3>
+        <p>Avaliamos riscos e chances reais antes de qualquer investimento de tempo.</p>
+      </div>
+      <div class="step">
+        <span class="num mono">03</span>
+        <h3>Habilitação</h3>
+        <p>Montamos e revisamos toda a documentação exigida, sem furos.</p>
+      </div>
+      <div class="step">
+        <span class="num mono">04</span>
+        <h3>Acompanhamento</h3>
+        <p>Seguimos o pregão até o resultado, com prazos sob controle.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HABILITAÇÃO / STAMP -->
+  <section id="habilitacao" class="wrap">
+    <div class="habilita">
+      <div>
+        <span class="eyebrow" style="color:#E4C983;">Documentação sem furos</span>
+        <h2>Habilitação revisada com o olhar de quem já aprovou centenas delas</h2>
+        <p>Cada exigência do edital conferida uma a uma, porque eu já estive na banca que reprova por detalhe.</p>
+      </div>
+      <div class="stamp-wrap" id="stampWrap">
+        <svg viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+          <circle cx="80" cy="80" r="70" fill="none" stroke="#8B2E2E" stroke-width="3"/>
+          <circle cx="80" cy="80" r="60" fill="none" stroke="#8B2E2E" stroke-width="1.5" stroke-dasharray="2 3"/>
+          <path id="stampCirc" d="M80,20 a60,60 0 1,1 -0.1,0" fill="none"/>
+          <text font-family="IBM Plex Mono, monospace" font-size="10.5" letter-spacing="3" fill="#8B2E2E" font-weight="600">
+            <textPath href="#stampCirc" startOffset="2%">HABILITAÇÃO CONFERIDA · NEXLICIT ·</textPath>
+          </text>
+          <text x="80" y="86" text-anchor="middle" font-family="Newsreader, serif" font-weight="700" font-size="24" fill="#8B2E2E">OK</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- REGIÃO -->
+  <section id="regiao" class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Região de atuação</span>
+      <h2>Empresas do noroeste paulista</h2>
+      <p>Atendimento a empresas fornecedoras de municípios do noroeste paulista.</p>
+    </div>
+    <div class="region-tags">
+      <span>Urânia</span>
+      <span>Jales</span>
+      <span>Santa Fé do Sul</span>
+      <span>Fernandópolis</span>
+      <span>General Salgado</span>
+      <span>Nova Independência</span>
+      <span>Aparecida d'Oeste</span>
+      <span>Dracena</span>
+      <span>Rubinéia</span>
+      <span>Mirassol</span>
+      <span>Votuporanga</span>
+      <span>+ municípios da região</span>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre" class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Sobre</span>
+      <h2>Quem está do seu lado</h2>
+    </div>
+    <div class="team">
+      <div class="team-member">
+        <div class="avatar"><img src="data:image/jpeg;base64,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" alt="Foto de Bruno Gitti" loading="lazy" width="96" height="96"></div>
+        <div>
+          <p><strong>Bruno Gitti</strong>: mais de cinco anos dedicados a licitações públicas, passando por Pregoeiro em prefeitura, além de um ano como fornecedor de produtos hospitalares e uma passagem por Customer Success numa empresa de software para licitações.</p>
+          <p>Já montei documentação para mais de 1.000 processos, participei de mais de 500 licitações como fornecedor, nas esferas estadual, federal e municipal, e assessorei mais de 50 clientes, todos satisfeitos.</p>
+          <p>Hoje, uno essa vivência dos dois lados da mesa à tecnologia de monitoramento para que empresas da região não percam mais nenhuma oportunidade por falta de tempo ou de informação.</p>
+          <div class="about-links">
+            <a href="https://www.linkedin.com/in/bruno-gitti" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+              linkedin.com/in/bruno-gitti
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="team-member">
+        <div class="avatar"><img src="data:image/jpeg;base64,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" alt="Foto de Vinícius Teixeira" loading="lazy" width="96" height="96"></div>
+        <div>
+          <p><strong>Vinícius Teixeira</strong>: onze anos de trabalho full time com licitações, com domínio tanto do ambiente eletrônico quanto do presencial. São mais de 4.000 licitações eletrônicas e mais de 300 presenciais disputadas, incluindo pregões presenciais, concorrências e cartas convite.</p>
+          <p>Nos últimos cinco anos, atendeu pessoalmente mais de 200 clientes entre prefeituras, hospitais e clínicas privadas, sempre com atendimento individualizado, olhando para a necessidade real de cada cliente em vez de aplicar uma fórmula pronta.</p>
+          <p>Hoje, une essa vivência de campo à gestão de dados voltada a objetivos estratégicos, organizando indicadores de resultado e fortalecendo a relação comercial entre empresas e clientes ao longo de todo o processo licitatório.</p>
+          <div class="about-links">
+            <a href="https://www.linkedin.com/in/vin%C3%ADcius-teixeira-0399b521b/" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+              linkedin.com/in/vinícius-teixeira
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato" class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Contato</span>
+      <h2>Prefere que nós te retornemos?</h2>
+      <p>Deixe seu nome, telefone e e-mail que entramos em contato o quanto antes. Nenhum dado é compartilhado com terceiros.</p>
+    </div>
+    <form name="contato" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="contact-form" action="/obrigado.html">
+      <input type="hidden" name="form-name" value="contato">
+      <p class="hp-field"><label>Não preencha este campo: <input name="bot-field"></label></p>
+      <div class="form-row">
+        <label>Nome
+          <input type="text" name="nome" autocomplete="name" required>
+        </label>
+        <label>Telefone
+          <input type="tel" name="telefone" autocomplete="tel" required>
+        </label>
+      </div>
+      <label>E-mail
+        <input type="email" name="email" autocomplete="email" required>
+      </label>
+      <label>Mensagem (opcional)
+        <textarea name="mensagem" rows="3"></textarea>
+      </label>
+      <label class="consent">
+        <input type="checkbox" name="consentimento" required>
+        <span>Concordo com a <a href="privacidade.html">Política de Privacidade</a> e autorizo o contato pelos dados enviados.</span>
+      </label>
+      <button type="submit" class="btn btn-primary">
+        Enviar mensagem
+      </button>
+    </form>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final-cta wrap">
+    <span class="eyebrow">Vamos conversar</span>
+    <h2>Vamos falar sobre o seu próximo edital?</h2>
+    <a class="btn btn-primary" href="https://wa.me/5517996728469?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20NexLicit%20e%20gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20de%20consultoria%20em%20licita%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-whatsapp"/></svg>
+      Chamar no WhatsApp
+    </a>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="footer-logo">
+      <span class="logo-mark"><svg width="20" height="20" aria-hidden="true" focusable="false"><use href="#icon-logo-mark"/></svg></span>
+      <strong class="mono">NEXLICIT</strong>: Consultoria em Licitações Públicas
+    </span>
+    <a href="tel:+5517996728469">Noroeste Paulista · (17) 99672-8469</a>
+    <a href="privacidade.html">Política de Privacidade</a>
+  </div>
+</footer>
+
+<script>
+  // Checklist de habilitação: itens marcados em sequência, depois reinicia.
+  // Construído com createElement (não innerHTML) para não haver nenhum
+  // caminho de injeção de HTML, mesmo a lista sendo estática.
+  const docItems = [
+    "Certidão negativa federal",
+    "Certidão negativa estadual",
+    "Regularidade FGTS",
+    "Atestado de capacidade técnica",
+    "Balanço patrimonial",
+    "Certidão negativa municipal"
+  ];
+  const checkIconNS = 'http://www.w3.org/2000/svg';
+  const docList = document.getElementById('docList');
+  const rows = docItems.map(label => {
+    const row = document.createElement('div');
+    row.className = 'doc-item';
+
+    const box = document.createElement('span');
+    box.className = 'doc-check';
+    const svg = document.createElementNS(checkIconNS, 'svg');
+    svg.setAttribute('viewBox', '0 0 16 16');
+    const path = document.createElementNS(checkIconNS, 'path');
+    path.setAttribute('d', 'M3 8.5 6.2 12 13 4');
+    path.setAttribute('fill', 'none');
+    path.setAttribute('stroke', '#12233D');
+    path.setAttribute('stroke-width', '2');
+    path.setAttribute('stroke-linecap', 'round');
+    path.setAttribute('stroke-linejoin', 'round');
+    svg.appendChild(path);
+    box.appendChild(svg);
+
+    const text = document.createElement('span');
+    text.textContent = label;
+
+    row.appendChild(box);
+    row.appendChild(text);
+    docList.appendChild(row);
+    return row;
+  });
+
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!prefersReducedMotion){
+    let i = 0;
+    let checking = true;
+    let cardVisible = true;
+    const tick = () => {
+      if(document.hidden || !cardVisible) return; // não gasta ciclo com a aba oculta ou o cartão fora da tela
+      if(checking){
+        if(i < rows.length){
+          rows[i].classList.add('checked');
+          i++;
+        } else {
+          checking = false;
+          setTimeout(() => { checking = null; }, 1200);
+        }
+      } else if(checking === null){
+        rows.forEach(r => r.classList.remove('checked'));
+        i = 0;
+        checking = true;
+      }
+    };
+    setInterval(tick, 650);
+
+    const docCard = document.querySelector('.doc-card');
+    if(docCard){
+      new IntersectionObserver((entries) => {
+        entries.forEach(entry => { cardVisible = entry.isIntersecting; });
+      }, {threshold:0.1}).observe(docCard);
+    }
+  } else {
+    rows.forEach(r => r.classList.add('checked'));
+  }
+
+  // Stamp animation on scroll into view
+  const stampWrap = document.getElementById('stampWrap');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        stampWrap.classList.add('in-view');
+        io.disconnect();
+      }
+    });
+  }, {threshold:0.5});
+  io.observe(stampWrap);
+</script>
+
+</body>
+</html>
